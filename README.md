@@ -2,7 +2,7 @@
 
 A small Swift package that audits an agent instruction file (CLAUDE.md, AGENTS.md, a saved project prompt) for **prompt debt**: lines written for an older model that still load into every agent session, and rules the current model's guidance says the file should have but doesn't. The checks are based on Anthropic's guide [Getting the most out of Opus 5.5](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/); the exact phrase lists are mine.
 
-Article: (added after publish)
+Article: [Your CLAUDE.md Is Legacy Code: How to Audit Prompt Debt After Opus 5.5](https://medium.com/@er.rajatlakhina/your-claude-md-is-legacy-code-how-to-audit-prompt-debt-after-opus-5-5-93fea078f1bd) (Medium)
 
 <img src="Demo/Screenshots/audit-cropped.png" alt="PromptDebt demo app on the iOS Simulator, Audit tab: counters show 1 delete, 3 rewrite and 1 add, followed by findings for lines 5, 9, 15 and 16 of a sample iOS team CLAUDE.md, each with a suggested fix." width="320">
 
