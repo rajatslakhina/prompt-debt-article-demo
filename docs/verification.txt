@@ -1,0 +1,24 @@
+== toolchain ==
+Xcode 27.2
+Build version 27B52
+swift-driver version: 1.168.6 Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+== simulator ==
+PDT-1126b 0F88AFE8-DD7E-481B-B131-A3D27A5E72A6 com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro com.apple.CoreSimulator.SimRuntime.iOS-27-2
+== rm -rf .build && swift build -Xswiftc -warnings-as-errors ==
+Build complete! (7.64 secs)
+== swift test ==
+  Test run started.
+  Test "Print per-rule counts for every file in PROMPT_DEBT_STUDY_DIR" skipped.
+  Test run with 68 tests in 5 suites passed after 0.014 seconds.
+== PROMPT_DEBT_STUDY_DIR=<20 public CLAUDE.md files> swift test --filter Study ==
+STUDY TOTAL files=20 clean=0 thinkHarder=0 reasoningInReply=0 vagueDesignBan=0 missingStopRule=17 stopRuleWithoutDestructiveGuard=3 invalidSuppression=0
+== bash Scripts/simulator-screenshots.sh (SIM_UDID=above; run after the last code change, Text.swift fence closer indent) ==
+Using simulator 0F88AFE8-DD7E-481B-B131-A3D27A5E72A6
+** BUILD SUCCEEDED **
+com.rajatlakhina.PromptDebtDemo: 26458
+Wrote screenshot to: /private/tmp/prompt-debt-article-demo/Demo/Screenshots/audit.png
+com.rajatlakhina.PromptDebtDemo: 26615
+Wrote screenshot to: /private/tmp/prompt-debt-article-demo/Demo/Screenshots/after.png
+com.rajatlakhina.PromptDebtDemo: 26760
+Wrote screenshot to: /private/tmp/prompt-debt-article-demo/Demo/Screenshots/reviewed.png
+EXIT 0

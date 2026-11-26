@@ -1,0 +1,10 @@
+# Agent instruction files, the library, the tests that audit them and the CI that runs them.
+# Enforced only when branch protection has "Require review from Code Owners" turned on.
+CLAUDE.md @rajatslakhina
+AGENTS.md @rajatslakhina
+/.claude/ @rajatslakhina
+/Sources/PromptDebt/ @rajatslakhina
+/Tests/PromptDebtTests/ @rajatslakhina
+/Package.swift @rajatslakhina
+/Scripts/ @rajatslakhina
+/.github/ @rajatslakhina
