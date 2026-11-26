@@ -173,7 +173,7 @@ let report = PromptDebtAuditor(catalog: team).audit(text)
 - `rm -rf .build && swift build -Xswiftc -warnings-as-errors`: passes (Swift 6.4.2, Xcode 27.2, macOS). Log: [docs/verification.txt](docs/verification.txt).
 - `swift test`: 68 tests in 5 suites (67 run and pass; the `Study` test is skipped unless `PROMPT_DEBT_STUDY_DIR` is set).
 - Demo built with `xcodebuild` and run on an iOS 27.2 Simulator (iPhone 17 Pro); each tab launched, confirmed still running, and screenshotted. The screenshots in `Demo/Screenshots/` come from that run (the `-cropped` copies were cropped by hand from that run to trim the status bar and the floating tab bar).
-- CI: (added after the first run on GitHub; CI uses the newest plainly numbered (non-beta, non-RC) Xcode on GitHub's macos-15 runner, which is almost certainly older than the local Xcode 27.2 above)
+- CI: [run 45831934249](https://github.com/rajatslakhina/prompt-debt-article-demo/actions/runs/45831934249) passed on GitHub's macos-15 runner with Xcode 26.3 (17C529), Swift 6.2.4: `swift build -Xswiftc -warnings-as-errors`, then `swift test` (68 tests in 5 suites; the study test skips without `PROMPT_DEBT_STUDY_DIR`), then the demo built, installed, launched and screenshotted on an iOS Simulator. Xcode 26.3 is older than the local Xcode 27.2 above, so the library builds on both.
 
 ## Sources
 
